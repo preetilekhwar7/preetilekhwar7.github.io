@@ -1,0 +1,122 @@
+{
+  "navigation": {
+    "name": "Preeti Lekhwar",
+    "work": "Work",
+    "resume": "Resume",
+    "journey": "Take the journey"
+  },
+  "resume": {
+    "href": "/resume/Preeti-Lekhwar-ATS-Resume.pdf",
+    "available": true
+  },
+  "hero": {
+    "role": "Senior Product Designer at Dell Technologies",
+    "headline": "I lead e-commerce design from strategy to shipped impact, turning browsing into buying.",
+    "experience": "11+ years in design.",
+    "workButton": "See the work",
+    "resumeButton": "Resume"
+  },
+  "proof": [
+    {
+      "value": "17%",
+      "label": "of PC Accessories page orders came through the Ecosystem module"
+    },
+    {
+      "value": "15.4% vs 4.0%",
+      "label": "conversion, Ecosystem module users vs the PC Accessories page overall"
+    },
+    {
+      "value": "US · Canada · Brazil",
+      "label": "where Ecosystem launched"
+    }
+  ],
+  "framework": {
+    "title": "How I decide what to design",
+    "lead": "The 6P Framework: six questions I use to challenge and validate every design decision.",
+    "questions": [
+      {
+        "name": "Problem",
+        "question": "Are we solving the right problem, and for whom?"
+      },
+      {
+        "name": "People",
+        "question": "What does the customer actually gain?"
+      },
+      {
+        "name": "Practicality",
+        "question": "Can we build it, and by when?"
+      },
+      {
+        "name": "Path",
+        "question": "How many steps or how much effort are we asking of the customer?"
+      },
+      {
+        "name": "Purpose",
+        "question": "Which business goal does this move, and how will we know?"
+      },
+      {
+        "name": "Proof",
+        "question": "Can I defend this with evidence?"
+      }
+    ],
+    "closing": "I used it with a junior designer on PC Accessory Bundles to rework where warranty information sits in the bundle card."
+  },
+  "workSectionTitle": "Selected work",
+  "taglines": {
+    "impact": "Results at a glance",
+    "framework": "My framework",
+    "journey": "The journey",
+    "storyLead": "The story behind",
+    "storyAccent": "the work.",
+    "contact": "Contact",
+    "contactLead": "Let's",
+    "contactAccent": "talk.",
+    "contactSubline": "Open to Lead and Staff Product Design roles."
+  },
+  "work": [
+    {
+      "visible": true,
+      "href": "/work/dell-ecosystem/",
+      "eyebrow": "Case Study 1: Dell Ecosystem",
+      "headline": "I led the design behind 17% of Dell's PC Accessories page orders",
+      "subline": "Turning a scattered accessories list into shoppable setups on Dell.com and Alienware.com.",
+      "proofPoints": [
+        "Ecosystem module users converted at 15.4%, vs 4.0% for the PC Accessories page overall",
+        "Led design direction and end-to-end UX across five functions, from customer complaints to launch",
+        "Launched in the US, Canada and Brazil"
+      ],
+      "image": "/assets/work-thumbnails/dell-ecosystem.jpg",
+      "imageAlt": "Dell Ecosystem module shown with shoppable PC accessories"
+    },
+    {
+      "visible": true,
+      "href": "/work/pc-accessory-bundles/",
+      "eyebrow": "Case Study 2: PC Accessory Bundles",
+      "headline": "I led Dell.com accessory bundles from strategy to launch",
+      "subline": "Four strategies, two tested concepts, one pragmatic pivot, shipped inside Ecosystem when the winning concept couldn't be built.",
+      "proofPoints": [
+        "Led design direction, stakeholder alignment and testing with 16 participants",
+        "Facilitated a 14-stakeholder concept vote and mentored a junior designer using my 6P Framework",
+        "Launched in September 2025 as an Ecosystem tab"
+      ],
+      "image": "/work/case-study-2/assets/10-shipped-desktop.jpg",
+      "imageAlt": "PC Accessory Bundles tab with bundle cards in Dell's Ecosystem module"
+    },
+    {
+      "visible": false,
+      "href": "/work/ai-website/",
+      "eyebrow": "Case Study 3 · In progress",
+      "title": "Building this portfolio with AI",
+      "summary": "A record of the decisions, iterations, and human review behind this website."
+    }
+  ],
+  "contact": {
+    "emailLabel": "Email",
+    "email": "Preeti.lekhwar7@outlook.com",
+    "emailHref": "mailto:Preeti.lekhwar7@outlook.com",
+    "linkedinLabel": "LinkedIn",
+    "linkedin": "linkedin.com/in/preeti-lekhwar-002742101/",
+    "linkedinHref": "https://www.linkedin.com/in/preeti-lekhwar-002742101/",
+    "resumeLabel": "Resume"
+  }
+}

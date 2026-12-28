@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/assets/tokens.css">
+<title>Dell Ecosystem: case study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Newsreader:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:var(--paper);--ink:#17151A;--mute:#5F5A64;--line:#D9D3C9;--acc:var(--teal);--soft:var(--card);--serif:'Manrope',system-ui,sans-serif;--sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;--pad:clamp(20px,5vw,72px)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--paper);--ink:#17151A}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;padding-top:env(safe-area-inset-top,0px)}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);background:rgba(232,238,235,.9);backdrop-filter:blur(8px);font-size:14px}
+nav a{text-decoration:none}nav .links{display:flex;gap:22px;color:var(--mute);font-weight:500}nav .links a:hover{color:var(--ink)}
+#bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--acc)}
+@media(max-width:860px){nav .links{display:none}}
+section{padding:clamp(72px,11vw,150px) var(--pad);border-top:1px solid var(--line)}
+.w{max-width:1240px;margin:0 auto}.n{max-width:680px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.022em;margin:0}
+h1{font-size:clamp(36px,5.6vw,80px);line-height:1.04;max-width:16ch}
+h2{font-size:clamp(28px,3.6vw,48px);line-height:1.12;max-width:22ch}
+h3{font-size:clamp(22px,2.4vw,30px);line-height:1.2}
+p{margin:0 0 1em}.lede{font-size:clamp(18px,1.8vw,22px);color:var(--mute);max-width:56ch}
+.sm{font-size:14px;color:var(--mute)}.k{font-size:14px;color:var(--acc);font-weight:600;margin-bottom:18px;display:block}
+.fig{margin:0}.fig figcaption{font-size:13px;color:var(--mute);margin-top:10px;max-width:70ch}
+.z{cursor:zoom-in}
+.shot{box-shadow:0 1px 2px rgba(23,21,26,.08),0 18px 48px -24px rgba(23,21,26,.35)}
+.hero{padding-top:clamp(120px,14vw,180px);border:0}
+.dest{margin-top:clamp(56px,8vw,110px)}
+.dest header{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-top:1px solid var(--ink);padding-top:14px;margin-bottom:28px}
+.dest header h3{font-size:clamp(22px,2.4vw,30px)}
+.dev{display:grid;grid-template-columns:1.7fr .8fr .8fr;gap:clamp(16px,3vw,48px);align-items:end}
+.dev figcaption{margin-top:12px}
+@media(max-width:760px){.dev{grid-template-columns:1fr 1fr}.dev .fig:first-child{grid-column:1/-1}}
+.trans{padding:clamp(90px,14vw,190px) var(--pad);text-align:left}
+.trans h2{max-width:16ch}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0 48px;margin-top:56px}
+.snap div{border-top:1px solid var(--line);padding:18px 0 26px}
+.snap dt{font-size:13px;color:var(--mute);margin-bottom:6px}.snap dd{margin:0;font-weight:500;font-size:20px;line-height:1.3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,120px);margin-top:56px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two ul{list-style:none;margin:20px 0 0;padding:0}.two li{padding:16px 0;border-top:1px solid var(--line);font-size:18px}
+.split{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.callout{border-left:2px solid var(--acc);padding:4px 0 4px 20px;margin:28px 0;max-width:60ch}
+.pains{margin-top:56px;border-top:1px solid var(--ink)}
+.pain{display:grid;grid-template-columns:1.1fr 1.6fr 1.3fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--line)}
+.pain h3{font-size:24px}.pain q{font-family:var(--serif);font-size:20px;font-style:normal;line-height:1.35;quotes:"“" "”"}
+.pain .o{font-size:15px;color:var(--mute)}.pain .o b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+@media(max-width:860px){.pain{grid-template-columns:1fr;gap:10px}}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--acc);color:var(--acc);padding:1px 10px;border-radius:99px;margin-top:8px}
+.ph{border:1px dashed var(--mute);padding:28px;font-size:14px;color:var(--mute);background:var(--soft);display:flex;align-items:center;justify-content:center;text-align:center;min-height:180px}
+.scen{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:48px 0;border-top:1px solid var(--ink)}
+.scen div{padding:20px 20px 24px 0}.scen h3{font-size:24px;margin-bottom:6px}.scen p{font-size:15px;color:var(--mute);margin:0}
+@media(max-width:760px){.scen{grid-template-columns:1fr 1fr}}
+.dec{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,6vw,96px);align-items:center}
+.dec:nth-of-type(even) .dtxt{order:2}.dec.first{border-top:1px solid var(--ink);margin-top:56px}
+.dtxt .num{font-family:var(--serif);font-size:20px;color:var(--acc);display:block;margin-bottom:10px}
+.dtxt p{color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}.chips li{font-size:14px;border:1px solid var(--line);padding:2px 12px;border-radius:99px;background:#fff}
+@media(max-width:860px){.dec{grid-template-columns:1fr}.dec:nth-of-type(even) .dtxt{order:0}}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:600px){.row2{grid-template-columns:1fr}}
+.stage{display:grid;grid-template-columns:200px 1fr;gap:clamp(24px,5vw,72px);padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
+.stage:first-of-type{border-top:1px solid var(--ink);margin-top:56px}
+.stage>div:first-child{font-family:var(--serif);font-size:24px;line-height:1.2}.stage>div:first-child span{display:block;font-family:var(--sans);font-size:14px;color:var(--mute);margin-top:6px}
+@media(max-width:760px){.stage{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;margin:24px 0;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:8px 16px 8px 0;border-bottom:1px solid var(--ink)}
+td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.wd{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0}
+.wd h4{margin:0 0 8px;font-size:15px}.wd ul{margin:0;padding-left:18px;font-size:15px}.wd li{margin-bottom:4px}
+@media(max-width:600px){.wd{grid-template-columns:1fr}}
+.fold{position:relative}.fold i{position:absolute;left:0;right:0;border-top:2px dashed var(--acc)}
+.fold i b{position:absolute;right:8px;top:6px;background:var(--acc);color:#fff;font:600 12px var(--sans);padding:2px 10px;border-radius:99px}
+.tl{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin:40px 0 8px;border-top:1px solid var(--ink)}
+.tl div{padding:14px 12px 0 0;font-size:14px;color:var(--mute)}.tl b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+@media(max-width:860px){.tl{grid-template-columns:1fr 1fr}}
+.coll{margin-top:48px;border-top:1px solid var(--ink)}
+.coll div{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}.coll b{font-weight:500;font-size:19px}
+@media(max-width:600px){.coll div{grid-template-columns:1fr;gap:4px}}
+.met{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,120px);margin:64px 0 0}
+@media(max-width:760px){.met{grid-template-columns:1fr}}
+.met .big{font-family:var(--serif);font-size:clamp(80px,12vw,160px);line-height:.9;letter-spacing:-.04em;color:var(--acc)}
+.met h3{margin:14px 0 8px}.met p{color:var(--mute);font-size:16px}
+.note{margin-top:56px;padding:20px 24px;background:var(--soft);font-size:15px;max-width:80ch}
+.pages{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,96px);margin-top:56px;align-items:start}
+@media(max-width:700px){.pages{grid-template-columns:1fr}}
+.lb{position:fixed;inset:0;background:rgba(20,22,28,.92);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lb-close{position:absolute;top:16px;right:20px;border:1px solid var(--teal);background:var(--card);color:var(--ink);border-radius:50%;width:42px;height:42px;font:24px/1 var(--sans);cursor:pointer}
+.lb.on{display:flex}.lb img{max-height:100%;max-width:100%;object-fit:contain}
+.close{padding:clamp(100px,14vw,200px) var(--pad);border-top:1px solid var(--ink)}
+.close a{font-family:var(--serif);font-size:clamp(32px,5vw,64px);text-decoration:none;border-bottom:2px solid var(--acc)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.first{--g:var(--ink);--gb:var(--teal);--gt:var(--teal);background:var(--paper);color:var(--g);min-height:min(100svh,880px);display:flex;align-items:center;padding:clamp(110px,14vw,160px) var(--pad) clamp(56px,8vw,96px);border:0;position:relative;overflow:hidden;background-image:radial-gradient(circle at 76% 9%,var(--frame) 0 3px,transparent 4px),radial-gradient(circle at 44% 14%,var(--frame) 0 2px,transparent 3px),radial-gradient(circle at 91% 34%,var(--frame) 0 2px,transparent 3px),radial-gradient(circle at 5% 47%,var(--frame) 0 3px,transparent 4px),radial-gradient(circle at 70% 52%,var(--frame) 0 3px,transparent 4px),radial-gradient(circle at 52% 80%,var(--frame) 0 2px,transparent 3px),radial-gradient(circle at 88% 70%,var(--frame) 0 2px,transparent 3px)}
+.first .w{width:100%}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:99px;padding:8px 18px;font-weight:500;font-size:16px}.pill b{color:var(--gt);font-weight:600}
+.first h1{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(38px,6.2vw,88px);line-height:1.06;letter-spacing:-.02em;max-width:17ch;margin:28px 0 0;color:var(--g)}.first h1 em{font-style:normal;}
+.first .sub{font-size:clamp(16px,1.5vw,19px);color:var(--muted-ink);max-width:54ch;margin:24px 0 0}
+.fstats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:20px clamp(28px,5vw,72px);margin:clamp(36px,5vw,56px) 0 0;padding:0}.fstats div{margin:0}.fstats dt{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.01em;line-height:1.15}.fstats dd{margin:4px 0 0;font-size:15px;color:var(--muted-ink)}
+@media(max-width:620px){.fstats{grid-template-columns:1fr 1fr}}
+.fbtn{display:flex;flex-wrap:wrap;gap:16px;margin-top:clamp(36px,5vw,56px)}.fbtn a{display:inline-block;text-decoration:none;font-weight:500;font-size:18px;padding:16px 34px;border-radius:99px;background:#fff;color:var(--g);transition:transform .2s}.fbtn a:first-child{background:var(--gb);color:#fff}.fbtn a:hover{transform:translateY(-2px)}
+.cs+.hero{padding-top:clamp(80px,11vw,150px);border-top:0}
+.cs{background:var(--paper);color:var(--ink);padding:0 var(--pad) clamp(72px,9vw,120px);border:0}.cs .w{max-width:1360px}
+.cgrid{display:grid;grid-template-columns:1.9fr 1fr;gap:20px}.card{background:#fff;border-radius:28px;padding:clamp(24px,3.4vw,48px)}
+.cmain{display:flex;flex-direction:column;min-height:440px}.back{align-self:flex-start;background:var(--card);color:var(--ink);border-radius:99px;padding:12px 24px;font-weight:500;text-decoration:none;font-size:16px}
+.eyebrow{color:var(--teal);font-size:16px;margin:auto 0 16px;padding-top:56px}
+.cs h2{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(32px,4.4vw,62px);line-height:1.1;letter-spacing:-.02em;max-width:18ch;margin:0 0 22px}
+.cs .desc{color:var(--muted-ink);font-size:clamp(16px,1.5vw,20px);max-width:52ch;margin:0}
+.meta{display:flex;flex-direction:column;justify-content:space-between;gap:28px;margin:0}.meta dt{font-size:15px;color:#5C6F65}.meta dd{margin:4px 0 0;font-size:clamp(18px,1.6vw,21px);font-weight:500;line-height:1.3}
+.klabel{margin:36px 0 12px 4px;font-size:15px;color:var(--muted-ink)}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.stat3 .card{padding:clamp(22px,2.6vw,36px);min-height:210px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.stat3 b{font-size:clamp(40px,4.6vw,64px);font-weight:600;letter-spacing:-.02em;line-height:1}.stat3 .hl{background:var(--card)}.stat3 .hl b{color:var(--teal)}.stat3 span{font-size:15px;color:var(--muted-ink);line-height:1.5}.stat3 .tx b{font-size:clamp(26px,2.8vw,36px)}
+@media(max-width:900px){.cgrid,.stat3{grid-template-columns:1fr}.cmain{min-height:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+
+.po{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,96px);margin-top:48px}.po p{color:var(--mute);margin-top:10px;max-width:42ch}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,4vw,56px);margin:40px 0 28px}
+.three div{border-top:2px solid var(--acc);padding-top:16px;font-size:18px;color:var(--mute)}.three b{display:block;font-size:clamp(26px,3vw,38px);font-weight:500;color:var(--ink);letter-spacing:-.02em}
+.note2{max-width:62ch}
+@media(max-width:760px){.po,.three{grid-template-columns:1fr}}
+.ins{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,40px);margin-top:48px}
+.ins>div{border-top:1px solid var(--ink);padding-top:16px}.ins .no{color:var(--acc);font-weight:600;font-size:15px}.ins h3{margin:10px 0 8px;font-size:22px}.ins p{color:var(--mute);font-size:16px}
+.ins .future{opacity:.9}.ins .future p:last-child{font-size:14px;margin-top:10px}
+@media(max-width:900px){.ins{grid-template-columns:1fr 1fr}}@media(max-width:560px){.ins{grid-template-columns:1fr}}
+.small{max-width:520px;margin-top:48px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:48px}
+.pair h3{font-size:20px;margin-bottom:4px}.pair .sm{margin-bottom:14px}@media(max-width:760px){.pair{grid-template-columns:1fr}}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px) clamp(24px,4vw,56px);margin-top:56px}
+.blk{border-top:1px solid var(--ink);padding-top:16px}.blk .no{color:var(--acc);font-weight:600;font-size:15px}.blk h3{margin:6px 0 6px}.blk p{color:var(--mute);font-size:16px;margin-bottom:16px}
+.blk .fr{background:var(--soft);padding:14px;height:250px;display:flex;align-items:center;justify-content:center}.blk .fr img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.blk .chips{margin:0 0 14px}
+@media(max-width:760px){.grid4{grid-template-columns:1fr}}
+.seq{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;counter-reset:s}
+.seq div{border-top:2px solid var(--ink);padding:14px 16px 0 0;font-weight:500;font-size:18px}.seq div span{display:block;color:var(--mute);font-weight:400;font-size:14px;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:48px 0}.stats b{display:block;font-size:clamp(30px,3.6vw,48px);font-weight:600;letter-spacing:-.02em;color:var(--acc);line-height:1.1}.stats span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.seq,.stats{grid-template-columns:1fr 1fr}}
+.ev{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}.ev img{width:100%}@media(max-width:760px){.ev{grid-template-columns:1fr}}
+.sch3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,48px);margin:56px 0 0}.sch3 h3{font-size:20px;margin:16px 0 6px}.sch3 p{font-size:15px;color:var(--mute)}
+.sch{height:150px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+.sch i{position:absolute;left:10%;right:10%;border-radius:2px;font:500 11px var(--sans);color:var(--mute);padding:3px 8px;font-style:normal}
+.sch .im{background:var(--soft)}.sch .st{background:rgba(91,52,200,.13)}.sch .ft{position:absolute;left:0;right:0;top:84px;border-top:2px dashed var(--acc)}
+.sch .ft+u{position:absolute;right:6px;top:88px;font:600 10px var(--sans);color:var(--acc);text-decoration:none}
+.contrib{display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(20px,4vw,48px);margin-top:48px}
+.contrib div{border-top:1px solid var(--ink);padding:16px 0 26px;font-size:17px;font-weight:500;line-height:1.4}.contrib span{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px}
+@media(max-width:860px){.contrib{grid-template-columns:1fr 1fr}}@media(max-width:560px){.contrib{grid-template-columns:1fr}}
+.dev img{width:100%;height:auto}.dev figure:not(:first-child) img{max-height:460px;width:auto;margin:0 auto}
+.dev{align-items:end}
+.bas{background:var(--paper);color:var(--ink)}.bas .sm,.bas .lede{color:var(--muted-ink)}
+.bagrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px);margin-top:48px}
+.bac{background:var(--card);border-radius:28px;padding:clamp(14px,2vw,28px)}
+.ba{--p:50%;position:relative;aspect-ratio:1/1.9;overflow:hidden;border-radius:16px;background:#fff;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.ba img{position:absolute;top:0;left:0;width:100%;height:auto;max-width:none}.ba .af{position:absolute;inset:0;background:#fff;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba .ln{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:var(--teal);pointer-events:none}
+.ba .hd{position:absolute;top:36%;left:var(--p);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;letter-spacing:-2px;pointer-events:none;box-shadow:0 2px 10px rgba(15,42,32,.3)}
+.ba .pl{position:absolute;top:12px;padding:6px 16px;border-radius:99px;font-size:14px;font-weight:600;color:#fff;pointer-events:none;z-index:2}.ba .pl.a{left:12px;background:var(--teal)}.ba .pl.b{right:12px;background:var(--structure)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;z-index:3;touch-action:pan-y}.ba:focus-within{outline:2px solid var(--teal);outline-offset:3px}
+.hint{background:var(--card);color:var(--teal);font-weight:500;padding:2px 14px 3px;border-radius:99px;white-space:nowrap}.hint::before{content:"\2039\203A";letter-spacing:-2px;margin-right:8px;font-weight:600}
+@media(max-width:860px){.bagrid{grid-template-columns:1fr}}
+.story{background:var(--paper);color:var(--ink);border:0;padding:clamp(24px,4vw,56px) var(--pad) clamp(72px,9vw,120px)}.story .w{max-width:1360px}
+.ban{background:#fff;border-radius:28px;padding:clamp(20px,3vw,36px) clamp(22px,3.4vw,48px);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ban p{margin:0;font-size:clamp(17px,1.8vw,22px);color:var(--ink);max-width:60ch;line-height:1.5}.ban a{background:var(--teal);color:#fff;text-decoration:none;font-weight:500;padding:13px 26px;border-radius:99px;font-size:16px}
+.sgrid{display:grid;grid-template-columns:300px 1fr;gap:24px;margin-top:clamp(40px,6vw,88px);align-items:start}
+.side{position:sticky;top:76px;background:#fff;border-radius:28px;padding:12px 0;max-height:calc(100vh - 100px);overflow:auto}.side ul{list-style:none;margin:0;padding:0}
+.side .g{padding:14px 20px 14px 26px;border-left:3px solid transparent}.side .g b{display:block;font-weight:500;font-size:17px;margin-bottom:6px}
+.side .g li{font-size:15px;padding:3px 0 3px 18px;position:relative}.side a{text-decoration:none;color:var(--muted-ink)}.side a:hover{color:var(--teal)}
+.side li.on>a{color:var(--teal);font-weight:500}.side li.on::before{content:"";position:absolute;left:4px;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+.side .g.act{background:var(--card);border-left-color:var(--teal)}
+.scol{display:flex;flex-direction:column;gap:20px;min-width:0}.sc{background:#fff;border-radius:28px;padding:clamp(22px,3.4vw,48px)}
+.cr{color:var(--teal);font-size:15px;margin:0 0 16px}.sc>h3{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(26px,3vw,38px);line-height:1.15;margin:0 0 28px;max-width:24ch}
+.m2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mint{background:var(--card);border-radius:20px;padding:clamp(18px,2.2vw,28px)}.mint h4{font-size:18px;font-weight:500;margin:0 0 10px;line-height:1.35}.mint p{font-size:16px;color:var(--muted-ink);margin:0 0 10px}.mint ul{margin:0;padding-left:20px;font-size:16px;color:var(--muted-ink)}.mint li{margin-bottom:8px}
+.bn{display:block;font-size:30px;font-weight:500;color:var(--teal);margin-bottom:6px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tri div{font-size:15px;color:var(--muted-ink)}.tri b{display:block;font-size:clamp(20px,2vw,26px);font-weight:500;color:var(--teal)}
+.sn{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 28px;margin:0}.sn dt{font-size:14px;color:var(--muted-ink)}.sn dd{margin:3px 0 0;font-weight:600;font-size:16px;line-height:1.35}
+.sc .small{max-width:480px;margin-top:28px}.sc .tag{border-color:var(--teal);color:var(--teal)}
+@media(max-width:1000px){.sgrid{grid-template-columns:1fr}.side{display:none}}@media(max-width:700px){.m2,.sn{grid-template-columns:1fr}.tri{grid-template-columns:1fr}}
+.side{height:min(640px,calc(100vh - 100px));max-height:none;overflow-y:scroll;scrollbar-width:auto;scrollbar-color:#8A8F8C var(--card);padding:8px 0}
+.side::-webkit-scrollbar{width:12px}.side::-webkit-scrollbar-track{background:var(--card);border-radius:12px;margin:14px 0}.side::-webkit-scrollbar-thumb{background:#8A8F8C;border-radius:12px;border:3px solid var(--card)}
+.side .g b{font-size:19px;line-height:1.3}.side .wl{display:block;font-size:15px;margin:0 0 4px;color:var(--muted-ink)}.side .g ul{margin:0}
+.side .g li::before{content:"";position:absolute;left:4px;top:.9em;width:5px;height:5px;border-radius:50%;background:var(--ink)}.side .g li.on::before{background:var(--teal);width:6px;height:6px}
+.side:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.sc{--acc:var(--teal);--soft:var(--card);--line:var(--frame)}.sc .sch .st{background:var(--card)}.sc .note{background:var(--card)}.sc .met .big{color:var(--teal)}
+.sc section,.sc .stage:first-of-type{margin-top:36px}.sc .lede{max-width:60ch}.sc>h3+.lede,.sc>h3+.sm{margin-top:-8px}
+.sc .shot{box-shadow:0 1px 2px rgba(15,42,32,.08),0 12px 32px -20px rgba(15,42,32,.35)}
+@media(min-width:861px){.sc .tl{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){.sc .stats,.sc .seq{grid-template-columns:1fr 1fr}}
+.goals{margin-top:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:20px}
+.grow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.gc{background:#fff;border-radius:28px;padding:clamp(24px,3vw,44px)}
+.gc.gt{display:flex;align-items:center}.gc.gt h3{font-family:'Newsreader',Georgia,serif;font-weight:500;color:var(--teal);font-size:clamp(32px,3.8vw,52px);line-height:1.12;letter-spacing:-.01em;max-width:8ch}
+.gc h3{font-weight:600;font-size:clamp(32px,3.4vw,46px);line-height:1.1;margin:0 0 22px;letter-spacing:-.02em}.gc .gs{font-size:18px;font-weight:500;margin:0 0 12px;color:var(--ink)}
+.gc ul{margin:0;padding-left:22px;color:var(--muted-ink);font-size:17px;line-height:1.55}.gc li{margin-bottom:6px}
+@media(max-width:900px){.grow{grid-template-columns:1fr}}
+.goals1{margin-top:20px;background:#fff;border-radius:28px;padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px)}
+.goals1>div+div{border-left:1px solid var(--frame);padding-left:clamp(24px,5vw,72px)}
+.goals1 h3{font-family:'Newsreader',Georgia,serif;font-weight:500;color:var(--teal);font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:0 0 14px}
+.goals1 ul{margin:0;padding-left:20px;color:var(--muted-ink);font-size:16px;line-height:1.5}.goals1 li{margin-bottom:5px}
+@media(max-width:760px){.goals1{grid-template-columns:1fr}.goals1>div+div{border-left:0;padding-left:0;border-top:1px solid var(--frame);padding-top:22px}}
+#c-voc2{opacity:.7;transition:opacity .3s}#c-voc2:hover{opacity:1}
+#c-voc2 p{font-size:12.8px;line-height:1.5;color:var(--ink)}#c-voc2 .tag{font-size:11.5px}
+#c-voc2,#c-voc2:hover{opacity:1;background:transparent;border:1.5px dashed var(--frame)}
+#c-voc2 h4{color:var(--muted-ink)}#c-voc2 .bn{color:var(--steel)}#c-voc2 p{color:var(--muted-ink);font-size:12.8px;line-height:1.5}
+#c-voc2 .tag{background:var(--frame);border-color:transparent;color:var(--muted-ink);font-size:12px}
+#shaping .split{grid-template-columns:1fr;gap:32px}
+#shaping .split>div:first-child{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,56px);align-items:start}#shaping .split>div:first-child .lede{grid-row:1/3;font-size:clamp(17px,1.6vw,20px)}
+#shaping .split .fig img{width:100%}
+@media(max-width:760px){#shaping .split>div:first-child{grid-template-columns:1fr}#shaping .split>div:first-child .lede{grid-row:auto}}
+#shaping .split>div:first-child .lede{font-size:17px;line-height:1.7;color:inherit;max-width:none;margin:0 0 1em}
+#shaping .split>div:first-child p{font-size:17px;line-height:1.7;color:inherit;max-width:none}
+.sc{--mute:var(--muted-ink)}
+.sc .lede{font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:var(--mute);max-width:62ch;margin:-8px 0 24px!important}
+#shaping .split>div:first-child .lede{grid-column:1/-1;grid-row:auto;font-size:clamp(17px,1.6vw,19px);line-height:1.65;color:var(--mute);max-width:62ch;margin:0 0 24px!important}
+.mint .opp{list-style:none;margin:14px 0 0;padding:0}.mint .opp li{margin:0;padding:11px 0;border-top:1px solid rgba(8,121,74,.25);font-size:17px;color:var(--ink)}.mint .opp b{display:inline-block;min-width:92px;color:var(--teal);font-weight:600}
+#c-voc .small{max-width:680px}.lb img{background:#fff;border-radius:10px}
+#c-voc .small{max-width:none}#c-voc .small img{width:100%}
+.lb img.pad{padding:clamp(18px,3.5vw,48px);border-radius:16px}
+.xl{color:var(--teal);text-decoration:underline;text-underline-offset:3px;font-weight:500}.xl:hover{color:var(--teal)}
+#shaping .row2{grid-template-columns:1fr}
+.sc{--mute:var(--muted-ink)}.sc p,.sc li{color:var(--mute)}
+#shaping .split>div:first-child p{color:var(--mute)}
+#strategy .pair{align-items:start}#strategy .pair .fig img{width:100%;aspect-ratio:2.08/1;object-fit:cover;object-position:top;border-radius:12px}
+#strategy .pair h3{margin:0 0 4px}#strategy .pair .sm{margin:0 0 14px}
+.sc p.cr{color:var(--teal)}
+#decisions .grid4{grid-template-columns:1fr;gap:0;margin-top:8px}
+#decisions .blk{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,4vw,48px);align-items:center;padding:28px 0;border-top:1px solid var(--frame)}#decisions .blk:first-child{border-top:1px solid var(--ink)}
+#decisions .blk .bt p{margin-bottom:12px}#decisions .bf{margin:0}#decisions .bf img{width:100%;border-radius:12px}#decisions .bf figcaption{margin-top:10px}
+@media(max-width:860px){#decisions .blk{grid-template-columns:1fr}}
+.vs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 8px}
+.vs .mint{display:flex;flex-direction:column;padding:18px 20px;min-height:158px}.vs .vn{font-size:13px;font-weight:600;color:var(--teal)}.vs h4{font-size:16px;margin:2px 0 0}
+.vs b{font-size:clamp(26px,2.8vw,38px);font-weight:600;letter-spacing:-.02em;color:var(--teal);line-height:1.1;margin-top:auto}.vs .vl{font-size:14px;color:var(--muted-ink);line-height:1.35;margin-top:4px}
+#validation .vrow{display:grid;grid-template-columns:5fr 7fr;gap:clamp(20px,4vw,48px);align-items:center;padding:28px 0;border-top:1px solid var(--frame)}#validation .vrow:first-of-type{margin-top:20px;border-top:1px solid var(--ink)}
+#validation .bt h3{margin:0 0 4px}#validation .bt>.sm{margin:0 0 16px}#validation .bf{margin:0}#validation .bf img{width:100%;border-radius:12px}#validation .bf figcaption{margin-top:10px}
+.vc{font-size:14px!important;margin:10px 0 0!important}
+.bars>div{display:grid;grid-template-columns:96px 1fr 38px;gap:12px;align-items:center;margin-bottom:10px;font-size:15px}.bars i{display:block;height:10px;background:var(--frame);border-radius:6px;overflow:hidden}.bars u{display:block;height:100%;background:var(--frame);border-radius:6px}.bars .win u{background:var(--teal)}.bars .win span,.bars .win b{color:var(--ink);font-weight:600}.bars b{font-weight:600;text-align:right}
+.fi{list-style:none;margin:16px 0 0;padding:0}.fi li{display:grid;grid-template-columns:1fr 18px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--frame);font-size:14.5px;line-height:1.35}.fi em{font-style:normal;color:var(--teal)}.fi span:last-child{color:var(--ink);font-weight:500}
+.wd2{display:grid;grid-template-columns:1fr 1.15fr;gap:20px}.wd2 h4{font-size:15px;margin:0 0 8px}.wd2 ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.4}.wd2 li{padding:5px 0 5px 22px;position:relative}.wd2 li::before{position:absolute;left:0;font-weight:600}.wd2 .ok li::before{content:"\2713";color:var(--teal)}.wd2 .xx li::before{content:"\2715";color:var(--muted-ink)}
+@media(max-width:900px){.vs{grid-template-columns:1fr 1fr}#validation .vrow{grid-template-columns:1fr}}
+.wd2{align-items:start}.wd2 .wk{background:var(--card);border-left:3px solid var(--teal);border-radius:12px;padding:14px 16px}.wd2 .wk h4{color:var(--teal)}.wd2 .wk li{color:var(--ink);font-weight:500}
+.wd2 .th{margin-bottom:8px}.wd2 .th b{display:block;font-size:12.5px;font-weight:600;color:#5C6F65;margin:6px 0 0;padding-left:22px}
+.wd2 .th b{display:inline-block;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--frame);padding:2px 12px;border-radius:99px;margin:8px 0 4px}
+.wd2{gap:28px}.wd2>div{border-top:1px solid var(--frame);padding-top:12px}
+.wd2 .wk{background:none;border-left:0;border-radius:0;padding:12px 0 0;border-top:2px solid var(--teal)}
+.wd2 h4{font-size:15px;margin:0 0 8px}.wd2 .wk h4{color:var(--teal)}
+.wd2 .wk li{font-size:16px;font-weight:500;color:var(--ink);padding:6px 0 6px 24px}
+.wd2 .th{margin:0 0 10px}.wd2 .th b{display:block;background:none;border-radius:0;padding:0 0 4px;margin:8px 0 4px;font-size:13px;font-weight:600;color:var(--muted-ink);border-bottom:1px solid var(--frame)}
+.wd2 .xx li{font-size:14.5px;color:var(--muted-ink);padding:4px 0 4px 24px}
+.stp{list-style:none;margin:6px 0 0;padding:0;counter-reset:s}.stp li{position:relative;padding:0 0 16px 40px;counter-increment:s}
+.stp li::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border:1.5px solid var(--frame);border-radius:50%;font-size:12.5px;font-weight:600;color:var(--muted-ink);display:flex;align-items:center;justify-content:center;background:#fff}
+.stp li::after{content:"";position:absolute;left:12.5px;top:30px;bottom:4px;width:1.5px;background:var(--frame)}.stp li:last-child{padding-bottom:0}.stp li:last-child::after{display:none}
+.stp b{display:block;font-size:16px;font-weight:600;color:var(--ink);line-height:1.35}.stp span{display:block;font-size:14px;color:var(--muted-ink);line-height:1.4}
+.stp li.done::before{content:"\2713";background:var(--teal);border-color:var(--teal);color:#fff}.stp li.done b{color:var(--teal)}
+#tradeoff .split{align-items:center}#tradeoff .fold .shot{width:100%}#tradeoff .fold figcaption{margin-top:10px}
+#tradeoff .small{max-width:none;margin-top:40px;background:#fff;border-radius:16px;padding:24px 28px}
+#tradeoff .small img{width:100%;height:auto;max-height:320px;object-fit:contain;background:#fff}
+#tradeoff .small figcaption{margin-top:14px;text-align:left}
+.ow-sec{padding:24px 0;border-top:1px solid var(--frame)}.ow-sec:first-of-type{border-top:0;padding-top:4px}
+.ow-h{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+.ow-own{list-style:none;counter-reset:o;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 32px}
+.ow-own li{counter-increment:o;position:relative;padding-left:34px;font-size:16px;line-height:1.45;color:var(--ink)}
+.ow-own li::before{content:counter(o,decimal-leading-zero);position:absolute;left:0;top:1px;font-size:13px;font-weight:600;color:var(--teal)}
+.ow-p{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}.ow-p b{display:block;font-size:15px;font-weight:600;color:var(--ink)}.ow-p span{display:block;font-size:14px;line-height:1.4;color:var(--muted-ink);margin-top:4px}
+.ow-tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);position:relative}
+.ow-tl::before{content:"";position:absolute;left:6px;right:6px;top:6px;height:2px;background:var(--frame)}
+.ow-tl li{position:relative;padding-top:28px;padding-right:10px}
+.ow-tl li::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--frame)}
+.ow-tl li:last-child::before{background:var(--teal);border-color:var(--teal)}
+.ow-tl .d{display:block;font-size:14px;font-weight:600;color:var(--ink);line-height:1.3}.ow-tl .l{display:block;font-size:13.5px;line-height:1.4;color:var(--muted-ink);margin-top:4px}
+@media(max-width:900px){.ow-own{grid-template-columns:1fr}.ow-p{grid-template-columns:1fr 1fr}.ow-tl{grid-template-columns:1fr;padding-left:28px}.ow-tl::before{left:6px;right:auto;top:6px;bottom:6px;width:2px;height:auto}.ow-tl li{padding:0 0 22px 0}.ow-tl li::before{left:-28px}}
+.fg{margin:6px 0 0}.fl{font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-radius:99px;padding:4px;gap:4px}.seg span{text-align:center;font-size:14.5px;font-weight:500;color:var(--muted-ink);padding:8px 6px;border-radius:99px}
+.seg span:nth-child(2){background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,42,32,.12);font-weight:600}
+.cb{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.cb li{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);padding:8px 12px;background:#fff;border:1px solid var(--frame);border-radius:10px}
+.cb i{width:14px;height:14px;border:1.5px solid var(--frame);border-radius:4px;flex:none}
+@media(max-width:560px){.cb{grid-template-columns:1fr}}
+.fg{margin:0}.ft{font-size:15px;line-height:1.5;color:var(--muted-ink);margin:0 0 12px}.ft b{color:var(--ink);font-weight:600}
+.first h1{font-family:'Newsreader',Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(35px,5.8vw,81px);line-height:1.08;letter-spacing:-.015em}
+figcaption .ce{display:block;margin-top:6px;font-size:12.5px;color:#5C6F65}
+.lb img,.lb img.pad{box-sizing:border-box;background:#fff;padding:5px;border-radius:18px;max-width:min(100%,1400px);max-height:100%;object-fit:contain;box-shadow:0 24px 60px -20px rgba(0,0,0,.5)}
+.sc{scroll-margin-top:96px}
+#problem-top{scroll-margin-top:0}
+</style><style>
+:root{--bg:var(--paper);--ink:var(--case-ink);--mute:var(--muted-ink);--line:var(--frame);--acc:var(--teal);--soft:var(--card);--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;color-scheme:light}
+body{background:var(--paper);color:var(--ink)} nav{background:var(--night);color:var(--steel);border:0} nav a{color:var(--steel)} nav .links a:hover,nav .links a.active{color:var(--cyan)}
+section{border-top:0}.meta,.case-metrics,.case-next,.pains,.snap div,.two li,.rc li,.sl ul,.facts,.cols4,.vt th,.vt td{border-color:transparent}.card,.case-point-grid li,.framework-grid li{background:var(--card);border:1px solid var(--frame)}
+.k,.num,.case-metric-grid strong{color:var(--teal)} .tag{border-color:var(--teal);color:var(--teal)} .callout{border-left-color:var(--teal)} .ph{background:var(--card);border-color:var(--muted-ink)}
+.case-metric-grid strong{font-family:'Fraunces',Georgia,serif}.back{color:var(--muted-ink)}.back:hover{color:var(--teal)}
+*[style*="var(--teal)"],*[style*="var(--teal)"],*[style*="var(--ink)"],*[style*="var(--teal)"],*[style*="var(--teal)"]{color:var(--teal)!important;border-color:var(--teal)!important;background-color:transparent!important}*[style*="var(--card)"],*[style*="var(--paper)"],*[style*="var(--card)"],*[style*="var(--card)"],*[style*="var(--paper)"],*[style*="var(--card)"]{background-color:var(--card)!important}*[style*="border-top"],*[style*="border-bottom"]{border-top-color:transparent!important;border-bottom-color:transparent!important}
+.cs,.first{background:var(--paper)!important;color:var(--ink)}.cs .card,.cs .mint,.cs .meta,.cs .fstats,.cs .pill{background:var(--card)!important;color:var(--ink)}.cs .mint{border-color:var(--frame)!important}.cs .back,.cs .hint{background:var(--card)!important;color:var(--teal)!important;border-color:var(--frame)!important}.cs .k,.cs .num,.cs .big,.cs .pill b,.cs .side li.on>a,.cs .side li.on::before,.cs .ow-own li::before{color:var(--teal)!important}.cs .side li.on::before,.cs .stp li.done::before,.cs .ow-tl li:last-child::before{background:var(--teal)!important;border-color:var(--teal)!important}.cs .side li::before,.cs .stp li::before,.cs .ow-tl li::before{border-color:var(--frame)!important;color:var(--muted-ink)!important}.cs .sub,.cs .fstats dd,.cs .sm,.cs .desc,.cs .meta dd{color:var(--muted-ink)!important}.cs .callout,.cs .keyi{border-left-color:var(--teal)!important}.cs .pl.a{background:var(--teal)!important;color:var(--card)!important}.cs .pl.b{background:var(--structure)!important;color:var(--bone)!important}
+.first,.cs,.bas,.story{background:var(--paper)!important;background-image:none!important;color:var(--ink)}.first .sub,.first .fstats dd,.bas .sm,.bas .lede,.story .sm,.story .lede{color:var(--muted-ink)!important}.first .fbtn a:first-child{background:var(--teal)!important;color:var(--card)!important}.first .fbtn a{background:var(--card)!important;color:var(--teal)!important;border:1px solid var(--frame)}.stat3 .hl,.bac,.sc .sch .st,.sc .note,.wd2 .wk{background:var(--card)!important}.stat3 .hl b,.ba .ln,.ba .hd,.ba .pl.a,.cr,.bn,.tri b,.sc .met .big,.vs .vn,.vs b,.ow-h,.fl,.xl{color:var(--teal)!important}.ba .ln,.ba .hd{background:var(--teal)!important}.side .g.act{background:var(--card)!important;border-left-color:var(--teal)!important}.mint{background:var(--card)!important;border-color:var(--frame)!important}.mint p,.mint ul,.side a,.bars i,.vs .vl{color:var(--muted-ink)!important}
+.bas .ba .pl.a{background:#17647A!important;color:#FFFDF8!important}.bas .ba .pl.b{background:#243746!important;color:#F1E8D6!important}
+</style></head><body>
+<nav aria-label="Case study"><a href="#top">Dell Ecosystem</a>
+<div class="links"><a href="#problem-top">Problem</a><a href="#strategy">Strategy</a><a href="#decisions">Decisions</a><a href="#tradeoff">Trade-off</a><a href="#launch">Outcomes</a></div>
+</nav>
+
+<main id="top">
+<section class="first"><div class="w">
+<h1>Turning scattered accessories into setups customers can explore and shop</h1>
+<p class="sub">Led UX and design direction on the Ecosystem experience, launched on Dell.com and Alienware.com in the US.</p>
+<dl class="fstats"><div><dt>11 months</dt><dd>project timeline</dd></div><div><dt>2</dt><dd>launch destinations</dd></div><div><dt>4</dt><dd>customer pain points</dd></div></dl>
+<div class="fbtn"><a href="#beforeafter">See the work</a></div>
+</div></section>
+
+<section class="cs" id="summary"><div class="w">
+<div class="cgrid"><div class="card cmain"><a class="back" href="/">Back to portfolio</a><p class="eyebrow">Dell Services &amp; Peripherals, Ecosystem</p><h2>Designing a scenario-based Ecosystem for accessory shopping</h2><p class="desc">A shopping experience that helps customers discover, visualise and shop complementary PC accessories, launched on Dell.com and Alienware.com.</p></div>
+<dl class="card meta"><div><dt>Outcome</dt><dd>An Ecosystem module live on Dell.com and Alienware.com in the US (Sep 2024), later launched on Dell.com in Canada and Brazil (July 2025)</dd></div><div><dt>My role</dt><dd>Senior Product Designer, leading UX and design direction</dd></div><div><dt>Team collaboration</dt><dd>Product Management, Marketing, Content, Accessibility and Engineering</dd></div><div><dt>Timeline</dt><dd>11 months, Sep ’23 to Jul ’24</dd></div></dl></div>
+<p class="klabel">Internal analytics</p><div class="stat3"><div class="card hl"><b>17%</b><span>of Dell PC Accessories page orders came through the Ecosystem module</span></div><div class="card"><b>15.4%</b><span>conversion for Ecosystem users, against 4.0% for the page overall</span></div><div class="card"><b>3</b><span>countries launched: US, Canada and Brazil</span></div></div>
+</div></section>
+
+<section class="bas" id="beforeafter"><div class="w"><span class="k">Before and after</span><h2>The same pages, before and after the Ecosystem module.</h2>
+<p class="lede" style="margin-top:20px"><span class="hint">Drag the handle to compare</span>. Each destination is shown on its own.</p>
+<div class="bagrid">
+<div><h3 style="font-size:22px;margin-bottom:12px">Dell.com · PC Accessories</h3><div class="bac"><div class="ba" id="ba1"><img src="images/img-01.jpg" alt="Before: original Dell PC Accessories page"><div class="af"><img data-from="Dell PC Accessories page with module in context" alt="After: Dell PC Accessories page with module in context"></div><span class="pl a">After</span><span class="pl b">Before</span><div class="ln"></div><div class="hd" aria-hidden="true">&lsaquo;&rsaquo;</div><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div></div><p class="sm" style="margin-top:12px">Before: the original accessories listing. After: the Ecosystem module on the PC Accessories page.</p></div>
+<div><h3 style="font-size:22px;margin-bottom:12px">Alienware.com</h3><div class="bac"><div class="ba" id="ba2"><img src="images/img-02.jpg" alt="Before: original Alienware page"><div class="af"><img data-from="Alienware page with module in context" alt="After: Alienware page with module in context"></div><span class="pl a">After</span><span class="pl b">Before</span><div class="ln"></div><div class="hd" aria-hidden="true">&lsaquo;&rsaquo;</div><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div></div><p class="sm" style="margin-top:12px">Before: the original Alienware page. After: the Ecosystem experience, adapted to the gaming context.</p></div></div>
+<p class="sm" style="margin-top:24px">In the “after” screens, the page around the module is blurred in the source asset so the focus stays on the experience.</p></div></section>
+
+<section class="story"><div class="w">
+<div class="ban"><p><b>Curious how we got here?</b> From understanding customer needs to shaping, testing and refining the experience, here’s the thinking behind it.</p><a href="#launch">Jump to outcomes</a></div>
+<div class="goals1" id="goals" aria-label="Goals"><div><h3>Customer goals</h3><ul><li>Discover and visualise accessories easily</li><li>Understand how products work together</li><li>Explore complementary products in combinations</li><li>Enjoy a seamless shopping experience</li></ul></div><div><h3>Business goals</h3><ul><li>Improve visibility and accessibility of Services &amp; Peripherals products</li><li>Encourage purchases of complementary accessories</li><li>Improve engagement with the shopping experience</li><li>Support accessory sales growth</li></ul></div></div>
+<div class="sgrid" id="problem-top"><aside class="side" aria-label="Case study contents" tabindex="0"><ul><li class="g"><b>Understand the customer problem</b><span class="wl">What I did</span><ul><li><a href="#c-voc">Define the problem statement</a></li><li><a href="#c-opp">Frame the opportunity</a></li><li><a href="#c-voc2">Flag compatibility as a future opportunity</a></li></ul></li><li class="g"><b>Shape the experience</b><span class="wl">What I did (+ Marketing, PM)</span><ul><li><a href="#shaping">Shape the opportunity into a feasible MVP</a></li><li><a href="#strategy">Refine the four scenarios and naming</a></li><li><a href="#decisions">Simplify interactions, add filters</a></li></ul></li><li class="g"><b>Validate and iterate</b><span class="wl">What I did</span><ul><li></li><li><a href="#tradeoff">Resolve the fold trade-off</a></li></ul></li><li class="g"><b>Deliver and launch</b><span class="wl">What I did</span><ul><li><a href="#delivery">Lead delivery across teams</a></li><li><a href="#launch">See the outcomes</a></li><li><a href="#reflection">Note what I’d explore next</a></li></ul></li></ul></aside>
+<div class="scol">
+<article class="sc" id="c-voc"><p class="cr">Understand the customer problem &gt; Problem statement</p><h3>Problem statement</h3>
+<p class="lede" style="margin:-8px 0 24px;max-width:62ch">Based on Customer Satisfaction (CSAT) and Dissatisfaction (DSAT) data, we identified key issues with the Accessories page that led to loss of sales and low attach rates. The problem comes down to four pain points.</p>
+<div class="m2"><div class="mint"><span class="bn">01</span><h4>Customers struggle to visualise complete setups</h4></div><div class="mint"><span class="bn">02</span><h4>Customers can’t shop accessories in combos</h4></div><div class="mint"><span class="bn">03</span><h4>Customers can’t find relevant accessories</h4></div><div class="mint" id="c-voc2"><span class="bn">04</span><h4>Customers can’t find compatible accessories</h4><p><span class="tag">Outside this MVP</span><br>Identified as a future opportunity and addressed in a separate project. This launch did not solve it.</p></div></div>
+<p class="sm" style="margin:20px 0 0">Validated against internal customer feedback.</p></article>
+<article class="sc" id="c-opp"><p class="cr">Understand the customer problem &gt; The opportunity</p><h3>From fragmented accessory shopping to connected setups.</h3>
+<div class="m2"><div class="mint"><h4>The problem</h4><p>Accessories were spread across different shopping pages, making it harder for customers to discover and combine products.</p></div>
+<div class="mint"><h4>The opportunity</h4><p>Make accessory shopping more intuitive.</p><ul class="opp"><li><b>Visualise</b> complete setups</li><li><b>Explore</b> accessories by need</li><li><b>Shop</b> complementary accessories</li></ul></div></div>
+<p class="sm" style="margin:20px 0 0;max-width:62ch">Page consolidation was a broader decision, executed by another team. My focus was the Ecosystem experience.</p></article>
+<article class="sc" id="shaping"><p class="cr">Shape the experience &gt; Shaping the experience</p>
+<h3>Turning a broad ambition into something buildable.</h3>
+<div class="split" style="margin-top:56px"><div>
+<p class="lede">Discovery drew on customer feedback, competitor research (including Lenovo and HP), existing customer feedback and stakeholder insights, and working sessions with Product Management, Marketing and other teams.</p>
+<p>A setup-based Ecosystem direction was already part of stakeholder conversations; the concept wasn’t mine to claim. My contribution was shaping it into a simple, usable and feasible experience.</p>
+<p>Earlier concepts were too complex and difficult to build at the time. The direction combined new ideas with substantial refinement of existing concepts to reach a feasible MVP.</p></div>
+<div></div></div>
+<div class="row2" style="margin-top:48px"><figure class="fig"><img class="shot z" src="images/img-04.jpg" alt="Low interaction concept"><figcaption>Concept, low interaction: lifestyle image with scenario switching and bundle deals, with products revealed on “Shop Now”.<span class="ce">Click image to enlarge</span></figcaption></figure>
+<figure class="fig"><img class="shot z" src="images/img-05.jpg" alt="Moderate interaction concepts"><figcaption>Concepts, moderate interaction: hotspots and video thumbnails. Heavier to build.</figcaption></figure></div></article>
+<article class="sc" id="strategy"><p class="cr">Shape the experience &gt; Scenarios</p>
+<h3>Move from browsing products to exploring setups.</h3>
+<p class="lede" style="margin-top:24px">Scenarios do the bucketing for customers, informed by Dell’s earlier capsule collections, HP and Lenovo research, and cross-functional discussion.</p>
+<div class="split" style="margin-top:40px"><p>My contribution: refining the scenarios and their naming, defining how products group under each, simplifying switching between scenarios, and improving product exploration.</p><p>Product assortment was finalised with Marketing. Grouping was collaborative, not a design-only decision. On-the-go, for example, included easier-to-carry products such as wireless mice and portable monitors.</p></div>
+<div class="pair rv"><figure class="fig"><h3>Dell.com</h3><p class="sm">Work From Home · Work From Office · On-the-go · Gaming</p><img class="shot z" src="images/img-06.jpg" alt="Dell scenario tabs with Work From Home products"><figcaption>Work From Home selected, with its curated accessories.</figcaption></figure>
+<figure class="fig"><h3>Alienware.com</h3><p class="sm">Competitive · Immerse Yourself · All Around</p><img class="shot z" src="images/img-07.jpg" alt="Alienware scenario tabs with Competitive products"><figcaption>Competitive selected, with its curated accessories.</figcaption></figure></div></article>
+<article class="sc" id="decisions"><p class="cr">Shape the experience &gt; Design decisions</p><h3>Four decisions that shaped what shipped.</h3>
+<div class="grid4"><div class="blk"><div class="bt"><span class="no">01</span><h3>Simplified</h3><p>Reduced interaction complexity to create a feasible MVP, keeping the core customer and business goals.</p></div><figure class="bf"><img class="shot z" src="images/img-08.jpg" alt="Dell module with the scenario tabs highlighted"><figcaption>Highlighted: one tab row switches scenarios, with no hotspots or hidden states.<span class="ce">Click image to enlarge</span></figcaption></figure></div><div class="blk"><div class="bt"><span class="no">02</span><h3>Curated</h3><p>Grouped accessories around familiar customer scenarios instead of asking customers to decide.</p></div><figure class="bf"><img class="shot z" src="images/img-09.jpg" alt="Alienware module with curated products highlighted"><figcaption>Highlighted: Alienware’s curated accessories under the Competitive scenario.</figcaption></figure></div><div class="blk"><div class="bt"><span class="no">03</span><h3>Filtered</h3><p>Proposed filters inside the module. Tiers reflect technical capability and positioning, not quality.</p><div class="fg"><p class="ft"><b>Tiers:</b> Essentials, Pro, Premium</p><p class="ft"><b>Categories:</b> Monitors, Headsets, Keyboard &amp; Mice, Webcams, Speaker Phones, Multi Port Adapters</p></div></div><figure class="bf"><img class="shot z" src="images/img-10.jpg" alt="Dell module with the filters highlighted"><figcaption>Highlighted: tier (Essentials, Pro, Premium) and category filters.</figcaption></figure></div><div class="blk"><div class="bt"><span class="no">04</span><h3>Actionable</h3><p>Made product information and Add to Cart accessible within the experience.</p></div><figure class="bf"><img class="shot z" src="images/img-11.jpg" alt="Dell module with price, rating and Add to Cart highlighted"><figcaption>Highlighted: price, rating and Add to Cart on each card.</figcaption></figure></div></div></article>
+
+<article class="sc" id="tradeoff"><p class="cr">Validate and iterate &gt; A real design trade-off</p><h3>Keeping the inspiration connected to the products.</h3>
+<p class="lede" style="margin-top:24px">The module paired a setup image with the product stack that made up the setup: the image to inspire, the products to buy.</p>
+<div class="sch3 rv">
+<div><div class="sch"><i class="im" style="top:8px;height:34px">Setup image</i><i class="st" style="top:48px;height:30px">Product stack</i><div class="ft"></div><u>fold</u></div><h3>Intention</h3><p>Setup image and complete product stack within one fold.</p></div>
+<div><div class="sch"><i class="im" style="top:8px;height:34px">Setup image</i><i class="st" style="top:48px;height:84px">Product stack: fixed proportions</i><div class="ft"></div><u>fold</u></div><h3>Constraint</h3><p>The stack’s height could not be reduced, and imagery depended on a content production process with technical limits.</p></div>
+<div><div class="sch"><i class="im" style="top:8px;height:18px">Shorter image</i><i class="st" style="top:32px;height:84px">Cards and titles above the fold</i><div class="ft"></div><u>fold</u></div><h3>Compromise</h3><p>Image height reduced as far as Content could support, so the image and at least the product cards and titles sit in the first fold. This shipped.</p></div></div>
+<p class="sm">Schematic, not to scale. The full module does not fit within one fold.</p>
+<div class="split" style="margin-top:56px"><div><p>I worked across teams to agree a feasible solution and standardised image guidelines for S, M and L viewports.</p><div class="callout"><b>In hindsight:</b> a horizontal layout could have kept the whole module together.</div></div>
+<figure class="fig fold"><img class="shot z" src="images/img-14.jpg" alt="Shipped Dell module with illustrative fold line"><i style="top:66%"><b>Initial fold (illustrative)</b></i><figcaption>Shipped module: image and product cards above the line, the rest below.</figcaption></figure></div>
+<figure class="fig small" style="max-width:none"><img class="shot z" src="images/img-15.jpg" alt="Image guidelines"><figcaption>Image guidelines for large (1920px), tablet (834px) and mobile (390px).</figcaption></figure></article>
+<article class="sc" id="delivery"><p class="cr">Deliver and launch &gt; Leadership and delivery</p><h3>Ownership that ran beyond the design files.</h3>
+<div class="ow-sec"><h4 class="ow-h">My contribution</h4><ol class="ow-own"><li>Owned design direction and end-to-end UX</li><li>Facilitated working and voting sessions</li><li>Led user testing and analysis</li><li>Helped shape the A/B test</li><li>Guided a junior designer through UI execution, and contributed to UI when needed</li><li>Reviewed the built experience and resolved gaps with developers before launch</li></ol></div>
+<div class="ow-sec"><h4 class="ow-h">Worked closely with</h4><div class="ow-p"><div><b>Product Management</b><span>Shaped the brief and A/B test</span></div><div><b>Marketing</b><span>Product assortment and imagery</span></div><div><b>Content</b><span>Image sizing and composition</span></div><div><b>Accessibility</b><span>Feedback incorporated before handoff</span></div><div><b>Engineering</b><span>Final handoff and build review</span></div></div></div>
+<div class="ow-sec"><h4 class="ow-h">Timeline</h4><ol class="ow-tl"><li><span class="d">Sep–Oct ’23</span><span class="l">Stakeholder brainstorm and low-fi wireframes</span></li><li><span class="d">Nov ’23</span><span class="l">High-fidelity prototypes</span></li><li><span class="d">Dec ’23–Jan ’24</span><span class="l">User-test synthesis</span></li><li><span class="d">Feb–Mar ’24</span><span class="l">Hand-off for A/B test</span></li><li><span class="d">Apr ’24</span><span class="l">A/B result synthesis</span></li><li><span class="d">May–Jun ’24</span><span class="l">Stakeholder feedback and votes</span></li><li><span class="d">Jul ’24</span><span class="l">MVP design handed over</span></li></ol></div>
+</article>
+<article class="sc" id="launch"><p class="cr">Deliver and launch &gt; Launch and outcomes</p><h3>From design direction to a live shopping experience.</h3>
+<p class="lede" style="margin-top:24px">The Ecosystem experience went live on Dell.com and Alienware.com in the US in September 2024. It went live on Dell.com in <a class="xl" href="https://www.dell.com/en-ca/shop/accessories" target="_blank" rel="noopener">Canada</a> and <a class="xl" href="https://www.dell.com/pt-br/shop/accessories" target="_blank" rel="noopener">Brazil</a> in July 2025. Alienware launched in the US only.</p>
+<div class="pages"><figure class="fig"><img class="shot z" src="images/img-16.jpg" alt="Dell PC Accessories page with module in context"><figcaption>Dell.com: the module within the PC Accessories page.</figcaption></figure>
+<figure class="fig"><img class="shot z" src="images/img-17.jpg" alt="Alienware page with module in context"><figcaption>Alienware.com: the module within the Alienware Accessories page.</figcaption></figure></div>
+<div class="met"><div><div class="big">17%</div><h3>Dell PC Accessories orders</h3><p>Share of orders on the PC Accessories page that came through the Ecosystem module.</p></div><div><div class="big">15.4%</div><h3>Ecosystem conversion</h3><p>Ecosystem users converted at 15.4%, against 4.0% for the page overall. Association, not proof that the module caused it.</p></div></div><p class="note"><b>Internal figures.</b> Shown as derived percentages; source data is withheld.</p></article>
+<article class="sc" id="reflection"><p class="cr">Deliver and launch &gt; Reflection</p><h3>What I’d explore next.</h3>
+<div class="two"><div><h3>A horizontal layout</h3><p style="margin-top:14px;color:var(--mute)">Rather than a vertical module, to keep the setup image and its products together and preserve context.</p></div>
+<div><h3>A higher funnel position</h3><p style="margin-top:14px;color:var(--mute)">Placing the module higher in the shopping journey to improve visibility and discovery.</p></div></div>
+<p class="sm" style="margin-top:32px">Retrospective recommendations; not changes made in the original launch.</p></article>
+</div></div></div></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="close"><div class="w"><p class="sm">That’s the Dell Ecosystem story.</p><a href="/#work" id="back">Back to selected work</a></div></div>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged image"><button class="lb-close" type="button" aria-label="Close enlarged image">×</button><img alt=""></div>
+<script>
+(function(){var bar=document.getElementById('bar');
+function p(){var h=document.documentElement.scrollHeight-innerHeight;void 0}
+addEventListener('scroll',p,{passive:true});p();
+var io='IntersectionObserver' in window?new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+var lb=document.getElementById('lb'),li=lb.querySelector('img'),close=lb.querySelector('.lb-close'),lastTrigger=null;
+function closeLightbox(){lb.classList.remove('on');if(lastTrigger)lastTrigger.focus()}
+document.querySelectorAll('img.z').forEach(function(im){im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Enlarge image: '+im.alt);im.addEventListener('click',o);im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ') {e.preventDefault();o.call(im)}});function o(){lastTrigger=im;li.src=im.src;li.alt=im.alt;li.classList.add('pad');lb.classList.add('on');close.focus()}});
+close.addEventListener('click',closeLightbox);lb.addEventListener('click',function(e){if(e.target===lb)closeLightbox()});addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))closeLightbox()});
+document.querySelectorAll('.ba').forEach(function(b){var im=b.querySelector('img[data-from]'),s=document.querySelector('img[alt="'+im.dataset.from+'"]');if(s)im.src=s.src;var r=b.querySelector('input');function u(){b.style.setProperty('--p',r.value+'%')}r.addEventListener('input',u);u()});
+(function(){var links=[].slice.call(document.querySelectorAll('.side a')),map={};links.forEach(function(a){var el=document.getElementById(a.getAttribute('href').slice(1));if(el)map[el.id]=a});
+if(!('IntersectionObserver' in window))return;
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;links.forEach(function(a){a.parentNode.classList.remove('on');a.closest('.g').classList.remove('act')});var a=map[e.target.id],g=a.closest('.g'),sd=g.parentNode.parentNode;a.parentNode.classList.add('on');g.classList.add('act');var top=g.offsetTop-8;if(sd.scrollHeight>sd.clientHeight)sd.scrollTo({top:top,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})},{rootMargin:'-30% 0px -60% 0px'});
+Object.keys(map).forEach(function(k){o.observe(document.getElementById(k))})})();
+})();
+(function(){var nav=document.querySelector('nav');document.querySelectorAll('nav .links a[href="#problem-top"],nav .links a[href="#strategy"],nav .links a[href="#decisions"],nav .links a[href="#validation"],nav .links a[href="#tradeoff"],nav .links a[href="#launch"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href').slice(1),el=document.getElementById(id);if(!el)return;e.preventDefault();var y=el.getBoundingClientRect().top+scrollY-(nav?nav.offsetHeight:0)-16;window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});history.replaceState(null,'','#'+id);});});})();
+(function(){var a=document.querySelector('nav .links a[href="#problem-top"]');if(!a)return;
+a.addEventListener('click',function(e){var el=document.getElementById('problem-top'),nav=document.querySelector('nav');if(!el)return;e.preventDefault();
+var y=el.getBoundingClientRect().top+scrollY-(nav?nav.offsetHeight:0)-16;
+window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});history.replaceState(null,'','#problem-top');});})();
+</script><script>(()=>{const links=[...document.querySelectorAll('nav .links a[href^="#"]')];const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);if(!('IntersectionObserver'in window))return;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-20% 0px -65%'});sections.forEach(s=>io.observe(s));})();</script></body></html>
